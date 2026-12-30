@@ -1,0 +1,37 @@
+{
+  "name": "videobase-ai-video-mcp",
+  "version": "1.0.0",
+  "description": "Open-source MCP server and Agent Skill for 2026 AI video per-second cost estimation, multi-platform pricing benchmarks, model release/retirement tracking, and camera-physics motion prompt design (powered by VideoBase CC BY 4.0 datasets).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "videobase-ai-video-mcp": "./src/index.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "video-generation",
+    "pricing-benchmark",
+    "veo-3-1-lite",
+    "kling-4-0",
+    "minimax-h3",
+    "wan-3-0",
+    "seedance",
+    "agent-skill",
+    "videobase"
+  ],
+  "homepage": "https://videobase.app/ai-video-cost-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/15564412316-blip/videobase-ai-video-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
