@@ -69,7 +69,7 @@ const TOOLS = [
   {
     name: "estimate_ai_video_cost",
     description:
-      "Estimate per-clip and per-second USD and credit cost across 128 verified 2026 AI video configurations (Veo 3.1 Lite, MiniMax H3 Max Turbo, Wan 3.0 Prime, HappyWan, Kling 4.0, Seedance 2.0 Mini, plus upcoming Beta specs). Includes realistic retake budget (1x–3x).",
+      "Estimate per-clip and per-second USD and credit cost across 270 verified AI video configurations across 14 live engines (Gemini Omni Flash 1.1, Veo 3.1 Lite, Luma Ray 3.2, Kling 4.5, Seedance 2.6 + Flash, PixVerse V6 Max, Wan 3.0 Prime, MiniMax H3 Max Turbo, etc.). Includes realistic retake budget (1x–3x).",
     inputSchema: {
       type: "object",
       properties: {
@@ -131,7 +131,7 @@ const TOOLS = [
   {
     name: "list_ai_video_model_releases",
     description:
-      "Query the verified 2026 AI video model release, pricing change, and retirement ledger (including Veo 3.1 Lite, Kling 4.0, MiniMax H3 Max Turbo, Wan 3.0 Prime, Seedance 2.0 Mini, and OpenAI Sora discontinuation milestones).",
+      "Query the verified AI video model release, pricing change, and retirement ledger across 14 live video engines (Gemini Omni Flash 1.1, Veo 3.1 Lite, Luma Ray 3.2, Kling 4.5, Seedance 2.6 + Flash, PixVerse V6 Max, Wan 3.0 Prime, MiniMax H3 Max Turbo, and OpenAI Sora discontinuation milestones).",
     inputSchema: {
       type: "object",
       properties: {
@@ -240,7 +240,7 @@ async function handleToolCall(name, args = {}) {
       policies: {
         welcomeCredits: dataset.policies?.welcomeCredits ?? 0,
         failedRenderAutoRefund: dataset.policies?.failedRenderAutoRefund ?? true,
-        liveVideoModelCount: dataset.policies?.liveVideoModelCount ?? 6,
+        liveVideoModelCount: dataset.policies?.liveVideoModelCount ?? 14,
       },
       results: sliced,
     };
