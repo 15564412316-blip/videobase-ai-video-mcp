@@ -2,7 +2,7 @@
 /**
  * VideoBase AI Video Pricing, Releases & Motion Prompt MCP Server (stdio JSON-RPC 2.0)
  * Zero external dependencies — runs on Node.js >= 18.
- * Fetches live CC BY 4.0 datasets from https://videobase.app/data/ with local offline fallback.
+ * Fetches live CC BY 4.0 datasets from https://videobase.app/data with local offline fallback.
  */
 
 import fs from "node:fs";
@@ -233,7 +233,7 @@ async function handleToolCall(name, args = {}) {
     return {
       asOf: dataset.meta?.asOf,
       license: dataset.meta?.license,
-      sourceUrl: "https://videobase.app/ai-video-cost-calculator/",
+      sourceUrl: "https://videobase.app/ai-video-cost-calculator",
       clipsCount,
       totalMatchingConfigs: matches.length,
       packs: dataset.packs,
@@ -255,7 +255,7 @@ async function handleToolCall(name, args = {}) {
     return {
       asOf: dataset.meta?.asOf,
       license: dataset.meta?.license,
-      sourceUrl: "https://videobase.app/ai-video-cost-calculator/",
+      sourceUrl: "https://videobase.app/ai-video-cost-calculator",
       platformsCount: rows.length,
       platforms: rows,
     };
@@ -284,7 +284,7 @@ async function handleToolCall(name, args = {}) {
       asOf: dataset.meta?.asOf,
       staleAt: dataset.meta?.staleAt,
       license: dataset.meta?.license,
-      sourceUrl: "https://videobase.app/ai-video-model-releases/",
+      sourceUrl: "https://videobase.app/ai-video-model-releases",
       lowestLiveHd: dataset.lowestLiveHd,
       modelMatrix: matrix,
       recentEntries: entries,
@@ -317,8 +317,8 @@ async function handleToolCall(name, args = {}) {
         aspectRatio === "9:16"
           ? "Generate a native 9:16 FLUX keyframe (5 cr) first, then run Image-to-Video on Veo 3.1 Lite (55 cr / 4s 720p) or Kling 4.0 / Wan 3.0 Prime to lock vertical framing."
           : "Lock a crisp first frame (or start+end keyframes for controlled transitions) before running Image-to-Video; use Veo 3.1 Lite (55 cr) for fast lighting tests before higher-tier final passes.",
-      guideUrl: "https://videobase.app/image-to-video-prompt-guide/",
-      costCalculatorUrl: "https://videobase.app/ai-video-cost-calculator/",
+      guideUrl: "https://videobase.app/image-to-video-prompt-guide",
+      costCalculatorUrl: "https://videobase.app/ai-video-cost-calculator",
     };
   }
 

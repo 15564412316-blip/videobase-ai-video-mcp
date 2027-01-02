@@ -2,7 +2,7 @@
 
 An open-source, zero-dependency **Model Context Protocol (MCP) server** and **Agent Skill** for budgeting AI video generation across **14 live video engines** and **270 verified configurations**, comparing US per-second pricing across major platforms, querying verified model release/retirement dates, and structuring stable Image-to-Video camera-physics prompts.
 
-Powered by [VideoBase](https://videobase.app/)'s live **CC BY 4.0** public datasets:
+Powered by [VideoBase](https://videobase.app)'s live **CC BY 4.0** public datasets:
 - Interactive Cost Calculator: https://videobase.app/ai-video-cost-calculator
 - Live Model Release & Pricing Tracker: https://videobase.app/ai-video-model-releases
 - Free Browser-Local AI Storyboard Generator: https://videobase.app/tools/ai-storyboard-generator
